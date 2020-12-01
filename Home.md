@@ -9,3 +9,9 @@ The UI lib allows you to easily create, manipulate and delete elements drawn in 
 [Draw](https://github.com/bordspel/ui-lib/wiki/Draw)\
 [Key](https://github.com/bordspel/ui-lib/wiki/Key)\
 [Mouse](https://github.com/bordspel/ui-lib/wiki/Mouse)
+
+### Custom Elements
+[Text](https://github.com/bordspel/ui-lib/wiki/Text)\
+[Button](https://github.com/bordspel/ui-lib/wiki/Button)\
+[Input](https://github.com/bordspel/ui-lib/wiki/Input)\
+[Image](https://github.com/bordspel/ui-lib/wiki/Image)\
