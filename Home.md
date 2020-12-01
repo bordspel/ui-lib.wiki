@@ -1,4 +1,4 @@
-Welcome to the bordspel wiki!
+The UI lib allows you to easily create, manipulate and delete elements drawn in Processing. The library comes with some built in Elements, but it is also possible to create your own custom Elements. 
 
 ### Elements
 [LayerManager](https://github.com/bordspel/ui-lib/wiki/LayerManager)\
