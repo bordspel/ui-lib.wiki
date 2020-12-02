@@ -16,6 +16,8 @@ y coordinate of the `Element`.
 * `Int#x`
 * `Int#y`
 * `boolean#hidden`
+* `boolean#focused`
+* `boolean#hovering`
 
 ### Basic Usage
 `#getID()`\
