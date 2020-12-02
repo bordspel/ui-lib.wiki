@@ -1,16 +1,16 @@
 ### Initiation
 `text = Text(id, x, y, text)`
 * id - ID of the Element.
-* x - x coordinate of the Element.
-* y - y coordinate of the Element.
-* text- Text displayed by the text Element.
+* x - x coordinate of the Text.
+* y - y coordinate of the Text.
+* text- Text displayed by the text Text.
 
 ### Basic Usage
 `setText(text)`\
-Set the text of the Element.
+Set the text of the Text.
 
 `setTextSize(textSize)`\
-Set the textsize of the Element. Default is 18.
+Set the textsize of the Text. Default is 18.
 
 `setColor(color)`\
-Set the color of the Element. 
+Set the color of the Text. 
